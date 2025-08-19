@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Marek Zábranský — Portfolio</title>
+<meta name="description" content="Portfolio Marka Zábranského — muzikant, autor písně o Ostrově, cvičitel a tvůrce." />
+<style>
+  :root{
+    --bg:#0b1220; --card:#0f1720; --muted:#9fb0c8; --text:#eaf1ff;
+    --accent:#ff5a79; --accent2:#6f8cff; --glass:rgba(255,255,255,.03);
+    --radius:14px; --shadow: 0 12px 30px rgba(2,6,23,.6);
+    --maxw:1100px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:
+      radial-gradient(800px 600px at 10% -10%, rgba(111,140,255,.08), transparent 20%),
+      radial-gradient(800px 600px at 110% 20%, rgba(255,90,121,.06), transparent 18%),
+      var(--bg);
+    color:var(--text); -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+  .wrap{max-width:var(--maxw); margin:36px auto; padding:28px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{
+    width:68px;height:68px;border-radius:16px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent2),var(--accent));
+    box-shadow:var(--shadow); font-weight:800; color:#fff; font-size:22px;
+  }
+  .brand h1{margin:0;font-size:20px}
+  .brand p{margin:0;color:var(--muted);font-size:13px}
+  .actions{display:flex;gap:10px;align-items:center}
+  .btn{
+    background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+    border:1px solid rgba(255,255,255,.04); color:var(--text); padding:10px 12px;
+    border-radius:10px; cursor:pointer; font-weight:700;
+  }
+  .btn.primary{background:linear-gradient(90deg,var(--accent2),var(--accent)); color:white; border:none}
+  main{display:grid;grid-template-columns:2fr 1fr; gap:20px}
+  @media(max-width:980px){ main{grid-template-columns:1fr} }
+  .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow); border:1px solid rgba(255,255,255,.02)}
+  .hero{display:flex;gap:18px;align-items:center}
+  .avatar{
+    width:140px;height:140px;border-radius:16px;background:linear-gradient(135deg,var(--accent2),var(--accent));
+    display:grid;place-items:center;font-size:40px;font-weight:800;color:#fff;flex:0 0 140px;
+  }
+  .hero h2{margin:0 0 6px;font-size:26px}
+  .hero p{margin:0;color:var(--muted)}
+  .meta{display:flex;gap:12px;margin-top:10px;flex-wrap:wrap}
+  .meta .tag{background:var(--glass); padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:700;border:1px solid rgba(255,255,255,.02)}
+  .about{margin-top:14px;color:#dfeafc}
+  .section-title{font-size:18px;margin:0 0 12px}
+  .videos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:720px){ .videos{grid-template-columns:1fr} }
+  .video-wrap{position:relative;padding-top:56.25%; overflow:hidden; border-radius:10px}
+  .video-wrap iframe{position:absolute; left:0;top:0;width:100%;height:100%;border:0;border-radius:10px}
+  .side .box{margin-bottom:12px}
+  .skills{display:flex;flex-direction:column;gap:8px}
+  .skill{display:flex;justify-content:space-between;align-items:center;background:var(--glass);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.02)}
+  footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+  a.link{color:var(--accent2);text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>MK</div>
+        <div>
+          <h1>Marek Zábranský</h1>
+          <p>Musician · Rapper · Fitness enthusiast</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://youtube.com/@markusbeatz88?si=69OVuMuL123cIfL0" target="_blank" rel="noopener">YouTube Channel</a>
+        <a class="btn" href="https://www.facebook.com/share/19NwqbPRq9/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn primary" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- left column -->
+      <section>
+        <div class="card hero" aria-labelledby="about-title">
+          <div class="avatar">MZ</div>
+          <div>
+            <h2 id="about-title">Marek Zábranský — profile</h2>
+            <p class="muted">Born 1989 · Age 36 · Lives in Přerov</p>
+            <div class="meta" aria-hidden>
+              <div class="tag">Rapper</div>
+              <div class="tag">Producer</div>
+              <div class="tag">Fitness</div>
+            </div>
+            <p class="about">
+              Marek is a Czech musician and rapper known for his track about <strong>Ostrov</strong>.
+              He once lived in Ostrov, where he also spent 3 years in prison — an experience that shaped much of his outlook and later inspired his lyrics.  
+              Today he lives in <strong>Přerov</strong> with his girlfriend Jarunka, his son Daniel and is very close with his mother Dana.  
+              Marek combines raw storytelling with energetic beats, and fitness has become one of his biggest hobbies — he trains regularly and considers it part of his lifestyle.  
+              At 36 years old he continues to produce music, perform and create new collaborations.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 class="section-title">Featured Tracks & Videos</h3>
+          <p class="muted">Below are two videos: an intro/background video and the rap about Ostrov.</p>
+          <div class="videos" role="list">
+            <div class="video-wrap" role="listitem">
+              <!-- background / supporting video -->
+              <iframe src="https://www.youtube.com/embed/_E9CNZzfFeQ" title="Intro / background video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-wrap" role="listitem">
+              <!-- rap about Ostrov -->
+              <iframe src="https://www.youtube.com/embed/5abDU6705P4" title="Rap o Ostrově" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <p style="margin-top:12px;color:var(--muted)">
+            Listen on YouTube channel: <a class="link" href="https://youtube.com/@markusbeatz88?si=69OVuMuL123cIfL0" target="_blank" rel="noopener">MarkusBeatz88</a>
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 class="section-title">Story — Ostrov</h3>
+          <p class="muted">Short note about the song</p>
+          <p>
+            Marek lived in Ostrov for a time, including three years in prison, which deeply influenced his worldview.  
+            The city, its people and local stories inspired him to write a rap dedicated to the town.  
+            The song mixes personal memories and social observation with a beat that reflects the city's mood.
+          </p>
+          <p style="color:var(--muted)"><em>Watch the track above to hear the full piece.</em></p>
+        </div>
+
+      </section>
+
+      <!-- right column -->
+      <aside class="side">
+        <div class="card box">
+          <h3 class="section-title">Quick Facts</h3>
+          <ul style="margin:0;padding:0 0 0 18px;color:var(--muted)">
+            <li>Age: <strong>36</strong></li>
+            <li>From: Ostrov, now Přerov</li>
+            <li>Family: Girlfriend Jarunka · Mother Dana · Son Daniel</li>
+            <li>Music: Rap / Beats / Production</li>
+            <li>Fitness: Regular trainer, big hobby</li>
+          </ul>
+        </div>
+
+        <div class="card box">
+          <h3 class="section-title">Skills</h3>
+          <div class="skills">
+            <div class="skill"><span>Writing / Lyrics</span><span class="muted">Expert</span></div>
+            <div class="skill"><span>Beat Production</span><span class="muted">Advanced</span></div>
+            <div class="skill"><span>Recording / Mixing</span><span class="muted">Intermediate</span></div>
+            <div class="skill"><span>Fitness / Training</span><span class="muted">Passion</span></div>
+          </div>
+        </div>
+
+        <div class="card box">
+          <h3 class="section-title">Latest Releases</h3>
+          <ul style="margin:0;padding:0 0 0 18px;color:var(--muted)">
+            <li><strong>Rap o Ostrově</strong> — single (YouTube)</li>
+            <li><strong>Studio Beats Vol.1</strong> — instrumental set</li>
+          </ul>
+        </div>
+
+        <div class="card box" id="contact">
+          <h3 class="section-title">Contact & Links</h3>
+          <p style="margin:0 0 8px;color:var(--muted)">YouTube: <a class="link" href="https://youtube.com/@markusbeatz88?si=69OVuMuL123cIfL0" target="_blank" rel="noopener">MarkusBeatz88</a></p>
+          <p style="margin:0 0 8px;color:var(--muted)">Facebook: <a class="link" href="https://www.facebook.com/share/19NwqbPRq9/?mibextid=wwXIfr" target="_blank" rel="noopener">Profile</a></p>
+          <p style="margin:0 0 8px;color:var(--muted)">Watch: <a class="link" href="https://youtu.be/_E9CNZzfFeQ?si=jbS8KyphvZFWZY-o" target="_blank" rel="noopener">Intro video</a></p>
+        </div>
+
+        <div class="card box">
+          <h3 class="section-title">Translate</h3>
+          <p style="margin:0;color:var(--muted)">Option to translate:</p>
+          <ul style="margin:0;padding:0 0 0 18px;color:var(--muted)">
+            <li><strong>English → Čeština</strong></li>
+            <li><strong>Čeština → English</strong></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>© Marek Zábranský — portfolio. Videos embedded from YouTube.</small>
+    </footer>
+  </div>
+</body>
+</html>
